@@ -4,6 +4,24 @@ Find the processes that outlived whatever started them — and stop creating the
 
 Part of the **evidence** plugin by LKC.
 
+## Install
+
+Either the whole **evidence** plugin, which is all four skills:
+
+```
+/plugin marketplace add lkc-studio/claude-plugins
+/plugin install evidence@lkc-plugins
+```
+
+Or this skill on its own:
+
+```bash
+git clone https://github.com/lkc-studio/claude-skill-strays.git ~/.claude/skills/strays
+```
+
+Then start a new session and ask something like *"everything is timing out — what is going on?"*
+
+
 ## The rule this exists for
 
 > **When several unrelated things start failing at once, the cause is almost
